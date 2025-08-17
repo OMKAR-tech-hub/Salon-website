@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Core Colors */
+    --color-background: #FEFCFA; /* off-white */
+    --color-foreground: #2C2825; /* warm-dark-brown */
+    --color-border: #E8DDD4; /* subtle-contrast */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #D4A574; /* rose-gold */
+    
+    /* Card Colors */
+    --color-card: #FFFFFF; /* white */
+    --color-card-foreground: #2C2825; /* warm-dark-brown */
+    
+    /* Popover Colors */
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #2C2825; /* warm-dark-brown */
+    
+    /* Muted Colors */
+    --color-muted: #F7F3F0; /* warm-neutral-base */
+    --color-muted-foreground: #6B6560; /* medium-contrast */
+    
+    /* Primary Colors */
+    --color-primary: #D4A574; /* rose-gold */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #E8DDD4; /* subtle-contrast */
+    --color-secondary-foreground: #2C2825; /* warm-dark-brown */
+    
+    /* Destructive Colors */
+    --color-destructive: #B85C5C; /* sophisticated-burgundy */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #F7F3F0; /* warm-neutral-base */
+    --color-accent-foreground: #2C2825; /* warm-dark-brown */
+    
+    /* Success Colors */
+    --color-success: #8B9A6B; /* muted-sage-green */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    /* Warning Colors */
+    --color-warning: #C4956C; /* warm-terracotta */
+    --color-warning-foreground: #FFFFFF; /* white */
+    
+    /* Error Colors */
+    --color-error: #B85C5C; /* sophisticated-burgundy */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    /* Shadow Variables */
+    --shadow-soft: 0 4px 20px rgba(212, 165, 116, 0.08);
+    --shadow-medium: 0 8px 30px rgba(212, 165, 116, 0.12);
+    --shadow-pronounced: 0 12px 40px rgba(212, 165, 116, 0.16);
+  }
+  
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .shadow-pronounced {
+    box-shadow: var(--shadow-pronounced);
+  }
+}
